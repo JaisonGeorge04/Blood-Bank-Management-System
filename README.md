@@ -62,7 +62,7 @@ Environment Variables
 
 Create a .env file in the root directory with your database configuration:
 
-envDB_HOST=localhost
+envDB_HOST=db
 DB_USER=root
 DB_PASSWORD=your_password
 DB_NAME=blood_bank_db
