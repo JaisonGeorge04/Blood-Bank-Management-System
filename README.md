@@ -64,12 +64,15 @@ MySQL (or use the Dockerized MySQL service)
 
 **Installation & Setup**
 
-bash# Clone the repository
-git clone https://github.com/<your-username>/blood-bank-management-system.git
+Bash#
+# Clone the repository
+git clone https://github.com/<JaisonGeorge04>/blood-bank-management-system.git
 cd blood-bank-management-system
 
-# Build and run using Docker
+# Build the Docker image
 docker build -t blood-bank-app .
+
+# Run the container
 docker run -p 5000:5000 blood-bank-app
 
 Environment Variables
