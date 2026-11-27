@@ -19,7 +19,14 @@ The entire application is containerized with Docker for consistent deployment ac
 
 **🛠️ Tech Stack**
 
-CategoryTechnologyLanguagePythonBackend FrameworkFlaskDatabaseMySQLAPI ArchitectureREST APIsContainerizationDockerAPI TestingPostmanVersion ControlGit & GitHub
+**Category**           |      **Technology**
+Language               |       Python
+Backend Framework      |       Flask
+Database               |       MySQL
+API Architecture       |       REST APIs
+Containerization       |       Docker
+API Testing            |       Postman
+Version Control        |       Git & GitHub
 
 **🏗️ System Architecture**
 
