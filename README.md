@@ -44,13 +44,13 @@ Version Control        |       Git & GitHub     |
 The application follows a layered architecture in which a Flask REST API handles incoming requests and communicates with a MySQL database for persistent data storage. An automated alert engine continuously monitors blood inventory levels and generates notifications when it detects a shortage.
 
 The API provides the following endpoints: 
-**Method**     |      **Endpoint**              |            **Purpose**
-POST           |     /donors                    |           Register a donor 
-GET            |     /donors/{id}               |           Retrieve a donor
-GET            |     /inventory                 |           View blood inventory
-PATCH          |     /inventory/{blood_group}   |           update stock  
-POST           |     /requests                  |           Submit blood request
-GET            |     /requests/{id}             |           Check Request Status
+**Method**     |      **Endpoint**              |            **Purpose**                 |
+POST           |     /donors                    |           Register a donor             |
+GET            |     /donors/{id}               |           Retrieve a donor             |
+GET            |     /inventory                 |           View blood inventory         |
+PATCH          |     /inventory/{blood_group}   |           update stock                 |
+POST           |     /requests                  |           Submit blood request         |
+GET            |     /requests/{id}             |           Check Request Status         |
 
 We tested all endpoints for success and error scenarios (e.g., invalid blood group, duplicate donor registration) using Postman. 
 
