@@ -18,7 +18,7 @@ The entire application is containerized with Docker for consistent deployment ac
 ✅ Tested REST APIs — All endpoints validated using Postman for reliability
 
 **🛠️ Tech Stack**
-
+-------------------------------------------------
 **Category**           |      **Technology**    |
 Language               |       Python           |
 Backend Framework      |       Flask            |
