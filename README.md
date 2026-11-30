@@ -70,7 +70,7 @@ git clone https://github.com/<JaisonGeorge04>/blood-bank-management-system.git
 cd blood-bank-management-system
 
 # Build the Docker image
-docker build -t blood-bank-app .
+docker build -t blood-bank-app
 
 # Run the container
 docker run -p 5000:5000 blood-bank-app
