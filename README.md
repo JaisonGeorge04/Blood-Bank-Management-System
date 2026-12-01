@@ -31,8 +31,8 @@ Version Control        |       Git & GitHub     |
 **🏗️ System Architecture**
 
 ┌─────────────┐      ┌──────────────┐       ┌───────────────┐
-│   Client /  │─────▶│  Flask REST  │─────▶│  MySQL        │
-│   Postman   │◀─────│  API Layer   │◀─────│  Database     │
+│   Client /  │─────▶│  Flask REST  │─────▶│   MySQL       │
+│   Postman   │◀─────│  API Layer   │◀─────│   Database    │
 └─────────────┘      └──────────────┘       └───────────────┘
                              │
                              |
