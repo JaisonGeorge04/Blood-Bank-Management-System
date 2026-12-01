@@ -35,6 +35,7 @@ Version Control        |       Git & GitHub     |
 │   Postman   │◀─────│  API Layer   │◀─────│  Database     │
 └─────────────┘      └──────────────┘       └───────────────┘
                              │
+                             |
                              ▼
                     ┌──────────────────┐
                     │  Shortage Alert  │
