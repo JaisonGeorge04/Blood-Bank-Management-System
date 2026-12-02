@@ -27,6 +27,7 @@ API Architecture       |       REST APIs        |
 Containerization       |       Docker           |
 API Testing            |       Postman          |
 Version Control        |       Git & GitHub     |
+-------------------------------------------------
 
 **🏗️ System Architecture**
 
