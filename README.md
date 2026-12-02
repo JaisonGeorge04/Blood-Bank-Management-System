@@ -54,6 +54,7 @@ GET            |     /inventory                 |           View blood inventory
 PATCH          |     /inventory/{blood_group}   |           update stock                 |
 POST           |     /requests                  |           Submit blood request         |
 GET            |     /requests/{id}             |           Check Request Status         |
+------------------------------------------------------------------------------------------
 
 We tested all endpoints for success and error scenarios (e.g., invalid blood group, duplicate donor registration) using Postman. 
 
