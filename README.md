@@ -43,7 +43,7 @@ Version Control        |       Git & GitHub     |
                     │  Engine          │
                     └──────────────────┘
 
-The application follows a layered architecture in which a Flask REST API handles incoming requests and communicates with a MySQL database for persistent data storage. An automated alert engine continuously monitors blood inventory levels and generates notifications when it detects a shortage.
+The application uses a layered architecture in which a Flask REST API handles incoming requests and communicates with a MySQL database for persistent data storage. An automated alert engine continuously monitors blood inventory levels and generates notifications when it detects a shortage.
 
 The API provides the following endpoints: 
 ------------------------------------------------------------------------------------------
