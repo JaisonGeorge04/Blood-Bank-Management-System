@@ -15,7 +15,7 @@ The entire application is containerized with Docker for consistent deployment ac
 🔄 **Request Processing** — Handles blood requests from hospitals/patients with status tracking
 👥 **Multi-Role Support** — Separate access flows for donors, hospital staff, and administrators
 🐳 **Fully Dockerized** — Simplified, consistent deployment using Docker containers
-✅ Tested REST APIs — All endpoints validated using Postman for reliability
+✅ **Tested REST APIs** — All endpoints validated using Postman for reliability
 
 **🛠️ Tech Stack**
 -------------------------------------------------
