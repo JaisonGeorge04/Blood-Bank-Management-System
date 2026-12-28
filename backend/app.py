@@ -6,7 +6,7 @@ from mysql.connector import pooling
 from werkzeug.security import generate_password_hash, check_password_hash
 from config import DB_CONFIG
 from datetime import datetime
-
+ 
 app = Flask(__name__)
 CORS(app)
 
